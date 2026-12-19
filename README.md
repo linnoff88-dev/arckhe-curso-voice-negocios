@@ -1,10 +1,10 @@
-[![arckhe-curso-voice-negocios — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-voice-negocios/)
+[![arckhe-curso-voice-negocios — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-voice-negocios/guia/)
 
 # arckhe-curso-voice-negocios — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-curso-voice-negocios/
+**URL:** https://linnoff88-dev.github.io/arckhe-curso-voice-negocios/guia/
 
 ## Estrutura
 
@@ -18,7 +18,7 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-voice-negocios/)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-voice-negocios/guia/)
 - [Repositório](https://github.com/linnoff88-dev/arckhe-curso-voice-negocios)
 
 ---
